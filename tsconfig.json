@@ -8,6 +8,9 @@
     },
     {
       "path": "./apps/nx-cypress-typecheck-bug"
+    },
+    {
+      "path": "./libs/feature"
     }
   ]
 }
