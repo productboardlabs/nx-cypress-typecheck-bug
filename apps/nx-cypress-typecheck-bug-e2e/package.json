@@ -1,0 +1,10 @@
+{
+  "name": "@nx-cypress-typecheck-bug/nx-cypress-typecheck-bug-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@nx-cypress-typecheck-bug/nx-cypress-typecheck-bug"
+    ]
+  }
+}
